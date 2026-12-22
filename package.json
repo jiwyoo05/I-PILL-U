@@ -1,0 +1,11 @@
+{
+  "name": "i-pill-u",
+  "version": "1.0.0",
+  "private": true,
+  "description": "대화가 기록이 되고, 기록이 관리로 이어지는 AI 복약 관리",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node test/logic.test.js && node test/server.test.js"
+  }
+}
